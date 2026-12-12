@@ -1,0 +1,1001 @@
+device_id,llm_diagnosis,llm_severity,evidence_valid,consistency_valid,severity_valid,policy_valid,risk,decision,validation_errors
+DEVICE_1,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_4,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_7,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_8,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_13,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_15,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_7,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_18,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_19,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_4,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_18,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_25,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_18,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_4,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_7,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_28,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_31,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_33,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_36,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_31,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_37,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_20,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_10,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_42,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_15,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_19,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_49,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_50,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_23,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_37,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_16,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_34,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_19,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_5,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_37,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_4,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_57,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_31,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_7,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_2,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_6,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_15,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_15,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_23,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_27,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_24,['LINK_FAILURE'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_20,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_51,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_15,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_31,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_8,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_15,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_48,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_18,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_15,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_49,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_42,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_27,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_18,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_37,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_27,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_59,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_23,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,False,HIGH,REJECTED,Unsafe or invalid recommendation
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_13,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_31,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_57,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_6,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_7,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_24,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_47,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_16,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_54,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_50,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_17,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_11,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_50,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_15,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_21,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_15,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_7,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_18,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_31,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_18,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_6,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_49,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_48,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_7,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_5,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_12,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_53,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_45,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_31,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_29,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_19,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_37,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_26,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_57,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_58,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_29,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_5,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_48,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_28,['HIGH_CPU_USAGE'],MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_14,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_23,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_7,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_4,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_28,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_20,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_7,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_4,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_48,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_34,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_58,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_48,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_1,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_37,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_23,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_57,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_57,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_33,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_4,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_17,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_57,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_57,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_60,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_14,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_37,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_32,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_7,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_55,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_10,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_49,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_55,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_15,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_57,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_31,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_7,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_6,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_19,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_15,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_10,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_32,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_57,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_37,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_45,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_17,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_32,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_47,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_46,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_12,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,['LINK_FAILURE'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_7,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_53,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_55,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_33,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_39,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_37,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_1,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_12,['LINK_FAILURE'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_18,['HIGH_CPU_USAGE'],MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_11,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_9,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_18,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_59,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_36,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_53,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_20,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_5,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_7,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_18,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_54,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_15,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_31,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_11,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_51,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_16,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_33,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_37,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_6,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_18,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_56,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_3,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_12,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_49,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_3,['HIGH_CPU_USAGE'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_14,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_48,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_39,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_9,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,['LINK_FAILURE'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_60,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_38,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_1,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,['HIGH_PACKET_LOSS'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_2,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_34,['HIGH_LATENCY'],LOW,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_21,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_1,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_59,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_50,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_28,['HIGH_CPU_USAGE'],MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_27,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_35,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_18,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_36,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_55,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_11,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_35,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_48,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_46,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_44,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_19,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_54,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_31,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_34,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_8,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_9,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_42,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_9,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_48,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_15,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_24,[],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_10,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_27,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_7,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_22,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_17,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_13,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_14,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_4,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_11,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_6,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_1,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_23,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_54,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_44,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_26,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_3,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_57,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_8,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_20,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_39,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_30,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_2,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_21,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_52,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_23,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_16,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_30,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_7,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_33,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_45,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_60,"['HIGH_LATENCY', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,False,True,True,True,HIGH,REJECTED,Evidence or completeness mismatch
+DEVICE_56,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_12,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_6,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_46,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_40,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_29,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_5,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_10,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_58,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_57,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_32,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_51,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_55,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_58,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_44,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_25,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_27,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_56,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_24,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_43,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_43,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_41,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE']",MEDIUM,False,True,True,True,MEDIUM,REJECTED,Evidence or completeness mismatch
+DEVICE_16,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_23,['HIGH_LATENCY'],LOW,False,True,False,True,MEDIUM,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_56,"['HIGH_LATENCY', 'HIGH_CPU_USAGE']",MEDIUM,False,True,False,True,HIGH,REJECTED,Evidence or completeness mismatch; Incorrect severity classification
+DEVICE_27,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_47,[],LOW,True,True,True,True,LOW,APPROVED,
+DEVICE_49,['HIGH_LATENCY'],LOW,True,True,False,True,MEDIUM,REJECTED,Incorrect severity classification
+DEVICE_14,"['HIGH_LATENCY', 'HIGH_PACKET_LOSS', 'HIGH_CPU_USAGE', 'LINK_FAILURE']",HIGH,True,True,True,True,HIGH,REQUIRES HUMAN APPROVAL,
+DEVICE_38,[],LOW,True,True,True,True,LOW,APPROVED,
